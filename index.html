@@ -24,7 +24,7 @@
       #tab_bar li {
         list-style-type: none;
         float: left;
-        width: 115px;
+        width: 100px;
         height: 30px;
         background-color: white;
       }
@@ -66,6 +66,10 @@
 <li id="tab1" onclick="myclick(1)" style="background-color: orange">
             fav
           </li>
+<li id="tab2" onclick="myclick(2)" >
+            ai
+          </li>
+
 <li id="tab3" onclick="myclick(3)" >
             sina
           </li>
@@ -79,7 +83,9 @@
 <li id="tab8" onclick="myclick(8)">
            gov
           </li>
-
+<li id="tab9" onclick="myclick(9)">
+           us
+          </li>
 <li id="tab11" onclick="myclick(11)">
            fx
           </li>
@@ -116,11 +122,18 @@
         </div>
       </div>    
 
-      <div class="tab_css" id="tab3_content" >
-        <div>
+<div class="tab_css" id="tab2_content" >
+    <div>
+        <iframe frameborder="0" width=100% height=3000px scrolling="yes" src="aibot.html"></iframe>
+    </div>
+</div>
+
+<div class="tab_css" id="tab3_content" >
+    <div>
 		<iframe frameborder="0" width=100% height=3000px scrolling="yes" src="https://finance.sina.com.cn/"></iframe>
 	</div>
-      </div>
+</div>
+
 <div class="tab_css" id="tab4_content">
         <div>
                 <iframe frameborder="0" width=100% height=3000px scrolling="yes" src="https://www.cls.cn/telegraph"></iframe>
@@ -141,6 +154,13 @@
                 <iframe frameborder="0" width=100% height=3000px scrolling="yes" src="https://www.gov.cn/zhengce/zuixin/"></iframe>
         </div>
     </div>
+
+<div class="tab_css" id="tab9_content">
+        <div>
+                <iframe frameborder="0" width=100% height=3000px scrolling="yes" src="https://finance.sina.com.cn/roll/#pageid=384&lid=2672&k=&num=50&page=1"></iframe>
+        </div>
+    </div>
+
 
 
 <div class="tab_css" id="tab11_content">
