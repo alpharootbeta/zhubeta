@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI助手导航</title>
+    <title>AI</title>
     <style>
         body {
             margin: 0;
@@ -98,7 +98,7 @@
     <div class="nav">
         <button class="active" onclick="openSite('kimi', this)">Kimi</button>
         <button onclick="openSite('yuanbao', this)">yuanbao</button>
-        <button onclick="openSite('qwen', this)">qwen</button>
+        <button onclick="openSite('deepseek', this)">deepseek</button>
         <button onclick="openSite('doubao', this)">doubao</button>
 
 
@@ -107,7 +107,7 @@
     <div class="frame-container">
         <iframe id="kimiFrame" class="active" src="https://kimi.ai"></iframe>
         <iframe id="yuanbaoFrame" src="https://yuanbao.tencent.com/chat/"></iframe>
-        <iframe id="qwenFrame" src="https://qwen.ai/"></iframe>
+        <iframe id="deepseekFrame" src="https://deepseek.com/"></iframe>
         <iframe id="doubaoFrame" src="https://doubao.com/chat"></iframe>
 
 
@@ -123,7 +123,7 @@
         const siteUrls = {
             'kimi': 'https://kimi.ai',
             'yuanbao': 'https://yuanbao.tencent.com/chat/',
-            'qwen':'https://qwen.ai/',
+            'deepseek':'https://deepseek.com/',
             'doubao': 'https://doubao.com/chat'
         };
 
