@@ -24,6 +24,8 @@ const BOOKMARKS = [
       { name: "fed", url: "https://www.federalreserve.gov/newsevents/speeches-testimony.htm" },
       { name: "shanghaieye", url: "https://www.shanghaieye.cn" },
       { name: "chinadaily", url: "https://www.chinadaily.com.cn" },
+      { name: "whitehouse", url: "https://www.whitehouse.gov" },
+
     ],
   },
   {
